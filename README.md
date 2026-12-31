@@ -12,7 +12,7 @@ with SQLite history, and a React dashboard.
 ## v2 web demo
 
 A polished, static research demo of the Phase 2 models lives in [`web/`](web/README.md) and deploys free to GitHub Pages:
-**https://abdu11ah11-code.github.io/FetalGuard-AI-v2/** (try the UCI model in the browser, read a raw CTG recording or your own CSV file, explore CTU-UHB birth
+**https://thecipher-dev.github.io/FetalGuard-AI-v2/** (try the UCI model in the browser, read a raw CTG recording or your own CSV file, explore CTU-UHB birth
 outcomes, compare all models).
 
 ## Course submission (AI372)
