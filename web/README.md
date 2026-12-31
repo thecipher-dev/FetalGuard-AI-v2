@@ -24,15 +24,25 @@ CTU-UHB database (PhysioNet, Open Data Commons Attribution License 1.0).
 
 ## Run locally
 
-```
+From the repository root, start the development server with the locked dependencies.
+
+```sh
 cd web
-npm install
-npm run dev        # http://localhost:5173
-npm run build      # static site in web/dist
+npm ci
+npm run dev
 ```
+
+Open http://localhost:5173. Stop the server with Ctrl+C before running the build and parity check in the same `web/` directory.
+
+```sh
+npm run build
+node tests/parity.mjs
+```
+
+The static site is written to `web/dist/`.
 
 ## Free hosting
 
 - **GitHub Pages** (set up): `.github/workflows/pages.yml` builds `web/` and deploys it on every push to `main` that touches `web/`.
-  The site is at `https://abdu11ah11-code.github.io/FetalGuard-AI-v2/`.
+  [Open the deployed demo](https://thecipher-dev.github.io/FetalGuard-AI-v2/).
 - Any static host also works (Netlify, Vercel, Cloudflare Pages): build command `npm run build`, base directory `web`, publish directory `web/dist`.
