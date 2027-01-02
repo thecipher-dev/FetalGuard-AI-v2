@@ -15,6 +15,16 @@ A polished, static research demo of the Phase 2 models lives in [`web/`](web/REA
 **https://thecipher-dev.github.io/FetalGuard-AI-v2/** (try the UCI model in the browser, read a raw CTG recording or your own CSV file, explore CTU-UHB birth
 outcomes, compare all models).
 
+To run just the v2 demo, use Node.js 22 as in the [web CI job](.github/workflows/ci.yml). Start in the repository root. The demo uses the bundled files, so you can skip the research pipeline and the v1 FastAPI setup.
+
+```bash
+cd web
+npm ci
+npm run dev
+```
+
+Open the local URL printed by Vite. After stopping the server, run `npm run build` and `node tests/parity.mjs` from `web/` to check the build and compare the browser calculations with the Python reference values.
+
 ## Course submission (AI372)
 
 | Item | Where |
